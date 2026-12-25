@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.exe
+*.pdb
+*.docx
+*.xlsx
+*.csv
+保存位置.txt
